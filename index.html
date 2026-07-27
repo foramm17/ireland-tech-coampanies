@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech Companies in Ireland — Directory</title>
+  <meta name="description" content="A lightweight, searchable directory of tech companies located in Ireland — company name, size, website, and address.">
+  <link rel="canonical" href="https://foramm17.github.io/ireland-tech-companies/">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Tech Companies in Ireland</h1>
+      <p class="tagline">A searchable directory of tech companies located in Ireland.</p>
+      <div class="search-bar">
+        <input
+          type="search"
+          id="search"
+          placeholder="Search by company name or address…"
+          autocomplete="off"
+          aria-label="Search companies by name or address">
+      </div>
+      <p class="count" id="count" role="status" aria-live="polite">Loading…</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <ul id="results" class="results"></ul>
+    <p id="empty" class="empty" hidden>No companies match your search.</p>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>
+      Data sourced from
+      <a href="https://github.com/mmanishh/tech-companies-ireland" target="_blank" rel="noopener noreferrer">mmanishh/tech-companies-ireland</a>,
+      licensed under the MIT License (Copyright © 2023 manish maharjan).
+      Original list compiled from techireland.org.
+    </p>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
